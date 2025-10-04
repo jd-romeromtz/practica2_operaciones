@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suma de 2 números</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Suma de 2 números</h1>
+
+    <form id="sum-form" autocomplete="off">
+
+      <div class="field">
+        <label for="n1">Número 1</label>
+        <input id="n1" name="n1" type="number" step="any" placeholder="Ej. 12.5" inputmode="decimal" />
+      </div>
+
+      <div class="field">
+        <label for="n2">Número 2</label>
+        <input id="n2" name="n2" type="number" step="any" placeholder="Ej. 7.3" inputmode="decimal" />
+      </div>
+
+      <div class="actions">
+        <button type="submit">Sumar</button>
+        <button type="button" id="clear">Limpiar</button>
+      </div>
+      
+    </form>
+
+    <p class="result" aria-live="polite">
+      Resultado: <span id="out">—</span>
+    </p>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
